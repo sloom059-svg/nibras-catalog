@@ -1,12 +1,8 @@
 {
-  "version": 4,
+  "version": 5,
   "title": "قنواتي",
   "showThumbnails": true,
   "channels": [
-    {
-      "name": "أصحاب مازن",
-      "channelId": "UCayyBWtI1PxJCtieqKUQZnA"
-    },
     {
       "name": "سعود وإخوانه - قناة سعود",
       "channelId": "UC7loSNYw43oSTLlThtm_Ytw"
