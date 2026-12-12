@@ -1,12 +1,8 @@
 {
-  "version": 7,
+  "version": 8,
   "title": "قنواتي",
   "showThumbnails": true,
   "channels": [
-    {
-      "name": "سعود وإخوانه - قناة سعود",
-      "channelId": "UC7loSNYw43oSTLlThtm_Ytw"
-    },
     {
       "name": "beIN SPORTS - ملخصات ومحتوى رياضي",
       "channelId": "UCJUCcJUeh0Cz2xyKwkw5Q1w"
@@ -33,6 +29,7 @@
     }
   ],
   "removedChannelIds": [
-    "UCVXFRM2jUeYyrp2Y9laB8WA"
+    "UCVXFRM2jUeYyrp2Y9laB8WA",
+    "UC7loSNYw43oSTLlThtm_Ytw"
   ]
 }
