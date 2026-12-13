@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "title": "قنواتي",
   "showThumbnails": true,
   "channels": [
@@ -30,6 +30,7 @@
   ],
   "removedChannelIds": [
     "UCVXFRM2jUeYyrp2Y9laB8WA",
-    "UC7loSNYw43oSTLlThtm_Ytw"
+    "UC7loSNYw43oSTLlThtm_Ytw",
+    "UCayyBWtI1PxJCtieqKUQZnA"
   ]
 }
