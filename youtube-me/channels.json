@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "title": "قنواتي",
   "showThumbnails": true,
   "channels": [
@@ -26,6 +26,10 @@
     {
       "channelId": "UCbId7e_Z7C63T8xmeeoyyGg",
       "name": "Wanees - كرتون إسلامي"
+    },
+    {
+      "channelId": "UCS7H8U-n5mINVJjJsaRtGHg",
+      "name": "Shaun the Sheep Official"
     }
   ],
   "removedChannelIds": [
